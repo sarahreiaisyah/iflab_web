@@ -1,0 +1,22 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "judul": "[TP Modul 10] Algoritma Pemrograman 1",
+      "tanggal": 10,
+      "bulan": "Sep"
+    },
+    {
+      "id": 2,
+      "judul": "[TP Modul 9] Struktur Data",
+      "tanggal": 26,
+      "bulan": "Jul"
+    },
+    {
+      "id": 3,
+      "judul": "[TP Modul 11] Dasar Pemrograman Berorientasi Objek",
+      "tanggal": 1,
+      "bulan": "Nov"
+    }
+  ]
+}
